@@ -3,23 +3,6 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-/**
- * Enrollment links ONE Student to ONE Course and is the single source of
- * truth for that student's marks and grade in that course.
- *
- * UML:
- *   Enrollment --> Student        (association, 1)
- *   Enrollment --> Course         (association, 1)
- *   Enrollment <>-- Mark          (composition, 0..*)
- *   Mark       --> Assessment     (association, 1)
- *
- * Assumed methods in the other classes:
- *   Mark:       Mark(Assessment, double), double getMark(), Assessment getAssessment()
- *   Assessment: double getWeight()  (percentage, e.g. 40 for 40%), String getTitle()
- *   Student:    String getID()
- *   Course:     String getCode()
- *   InvalidMarkException: constructor taking a String message
- */
 public class Enrollment {
 
     private final Student student;
